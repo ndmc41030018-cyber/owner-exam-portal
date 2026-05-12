@@ -1,0 +1,9 @@
+.env
+.vercel
+data/
+uploads/
+__pycache__/
+*.py[cod]
+*.sqlite3
+.pytest_cache/
+.ruff_cache/

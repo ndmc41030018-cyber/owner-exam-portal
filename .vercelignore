@@ -1,0 +1,10 @@
+.git
+.github
+.do
+data
+uploads
+tests
+__pycache__
+*.pyc
+*.sqlite3
+.env
